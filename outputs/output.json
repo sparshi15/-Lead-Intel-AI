@@ -1,0 +1,1025 @@
+[
+  {
+    "domain": "postman.com",
+    "company_name": "Postman",
+    "status": "success",
+    "company_overview": "Postman is a collaboration platform for API development. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+    "target_audience": "Developers, QA engineers, API and platform teams, and security and governance teams use Postman, from individuals building their first API to enterprises managing APIs at scale.",
+    "industry": "API platform",
+    "products_and_services": [
+      "API engineering",
+      "Spec Hub",
+      "Flows",
+      "Agent Mode",
+      "API Catalog",
+      "Postman CLI",
+      "Integrations",
+      "Workspaces"
+    ],
+    "contact_emails": [
+      {
+        "email": "info@postman.com",
+        "category": "info",
+        "source_url": "https://www.postman.com/company/about-postman/",
+        "source_type": "official_website",
+        "context": "info@postman.com San Francisco (HQ) One Market Plaza 1 Market Street Steuart Tower Suite 0800 San Francisco, CA 94105 +1 415 796 6470 info@postman.com Get directions →"
+      },
+      {
+        "email": "info-jp@postman.com",
+        "category": "info",
+        "source_url": "https://www.postman.com/company/about-postman/",
+        "source_type": "official_website",
+        "context": "info-jp@postman.com Tokyo Shin-Marunouchi Bldg 10th Floor 1-5-1 Marunouchi, Chiyoda-ku Tokyo 100-6510, Japan 〒100-6510東京都代田区丸の内1-5-1新丸の内ビルディング10F +81-3-6843-3777 info-jp@postman.com Get directions →"
+      },
+      {
+        "email": "accommodations@postman.com",
+        "category": "accommodations",
+        "source_url": "https://www.postman.com/company/careers/",
+        "source_type": "official_website",
+        "context": "accommodations@postman.com here"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO and co-founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "linkedin_evidence": {
+          "source_id": "S8",
+          "quote": "Abhinav Asthana Headline: CEO and Founder at Postman Current role: Founder And CEO"
+        },
+        "source_urls": [
+          "https://www.postman.com/company/about-postman/",
+          "https://www.linkedin.com/in/abhinavasthana"
+        ],
+        "evidence": [
+          {
+            "source_id": "S2",
+            "quote": "Abhinav Asthana, Postman's CEO and co-founder"
+          }
+        ]
+      }
+    ],
+    "confidence_score": 0.9964,
+    "confidence_label": "HIGH",
+    "confidence_breakdown": {
+      "company_overview": 1.0,
+      "target_audience": 1.0,
+      "contact_information": 1.0,
+      "leadership": 1.0,
+      "source_reliability": 0.9763,
+      "reasons": [
+        "Limited coverage, external sources or conflicts"
+      ]
+    },
+    "sources": {
+      "S1": {
+        "url": "https://www.postman.com/",
+        "source_type": "official_website",
+        "page_title": "API engineering for your agents",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S2": {
+        "url": "https://www.postman.com/company/about-postman/",
+        "source_type": "official_website",
+        "page_title": "About Postman",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S3": {
+        "url": "https://www.postman.com/company/contact-us/",
+        "source_type": "official_website",
+        "page_title": "Contact Us | Postman",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S4": {
+        "url": "https://www.postman.com/pricing/",
+        "source_type": "official_website",
+        "page_title": "Plans & Pricing | Postman API Platform",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S5": {
+        "url": "https://www.postman.com/product/",
+        "source_type": "official_website",
+        "page_title": "Postman: API engineering for your agents",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S6": {
+        "url": "https://www.postman.com/company/careers/",
+        "source_type": "official_website",
+        "page_title": "Careers | Postman",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S7": {
+        "url": "https://www.postman.com/company/press-media/",
+        "source_type": "official_website",
+        "page_title": "Press and Media | Postman",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S8": {
+        "url": "https://www.linkedin.com/in/abhinavasthana",
+        "source_type": "search_result",
+        "page_title": "https://www.linkedin.com/in/abhinavasthana",
+        "http_status": null,
+        "search_excerpt": "Abhinav Asthana Headline: CEO and Founder at Postman Current role: Founder And CEO"
+      }
+    },
+    "evidence": {
+      "company_name": [
+        {
+          "source_id": "S1",
+          "quote": "Postman is a collaboration platform for API development."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Postman is an API platform for building and using APIs."
+        }
+      ],
+      "company_overview": [
+        {
+          "source_id": "S1",
+          "quote": "Postman is a collaboration platform for API development."
+        },
+        {
+          "source_id": "S2",
+          "quote": "Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster."
+        }
+      ],
+      "industry": [
+        {
+          "source_id": "S2",
+          "quote": "Postman is an API platform for building and using APIs."
+        }
+      ],
+      "product/API engineering": [
+        {
+          "source_id": "S1",
+          "quote": "API engineering for your agents"
+        }
+      ],
+      "product/Spec Hub": [
+        {
+          "source_id": "S1",
+          "quote": "Spec Hub"
+        }
+      ],
+      "product/Flows": [
+        {
+          "source_id": "S1",
+          "quote": "Flows"
+        }
+      ],
+      "product/Agent Mode": [
+        {
+          "source_id": "S1",
+          "quote": "Agent Mode"
+        }
+      ],
+      "product/API Catalog": [
+        {
+          "source_id": "S1",
+          "quote": "API Catalog"
+        }
+      ],
+      "product/Postman CLI": [
+        {
+          "source_id": "S1",
+          "quote": "Postman CLI"
+        }
+      ],
+      "product/Integrations": [
+        {
+          "source_id": "S1",
+          "quote": "Integrations"
+        }
+      ],
+      "product/Workspaces": [
+        {
+          "source_id": "S1",
+          "quote": "Workspaces"
+        }
+      ],
+      "target_audience": [
+        {
+          "source_id": "S5",
+          "quote": "Developers, QA engineers, API and platform teams, and security and governance teams use Postman, from individuals building their first API to enterprises managing APIs at scale."
+        }
+      ]
+    },
+    "company_linkedin_urls": [
+      "https://www.linkedin.com/company/postman-platform"
+    ],
+    "company_linkedin_sources": {
+      "https://www.linkedin.com/company/postman-platform": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    },
+    "execution_metrics": {
+      "pages_discovered": 162,
+      "pages_attempted": 7,
+      "pages_scraped": 7,
+      "pages_failed": 0,
+      "pages_duplicate": 0,
+      "directory_requests": 0,
+      "raw_html_bytes": 3244137,
+      "cleaned_text_bytes": 65539,
+      "estimated_tokens_before": 12806,
+      "estimated_tokens_after": 3671,
+      "content_reduction_percentage": 71.33,
+      "input_tokens": 3510,
+      "output_tokens": 457,
+      "total_tokens": 3967,
+      "estimated_llm_cost_usd": 0.00076122,
+      "estimated_search_cost_usd": 0.008,
+      "estimated_total_cost_usd": 0.00876122,
+      "search_requests": 1,
+      "execution_time_seconds": 19.912,
+      "requests": [
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 1.612,
+          "status": "ok",
+          "input_tokens": 3510,
+          "output_tokens": 457,
+          "total_tokens": 3967,
+          "estimated_cost_usd": 0.0007612200000000001
+        },
+        {
+          "provider": "tavily",
+          "model": null,
+          "retry_count": 0,
+          "duration_seconds": 0.855,
+          "status": "ok",
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_cost_usd": 0.008
+        }
+      ]
+    },
+    "errors": [],
+    "warnings": [
+      "Discarded unsupported target_audience",
+      "Discarded unsupported product",
+      "Discarded unsupported leadership claim"
+    ],
+    "decisions": [
+      "Loading homepage",
+      "Discovered 43 relevant URLs including homepage",
+      "Fetching 3 ranked pages",
+      "Cleaned 4 distinct sources",
+      "Requesting structured extraction from 4 sources",
+      "Checked model claims against submitted evidence",
+      "Crawl - More website evidence needed - audience, profiles",
+      "Fetching 3 ranked pages",
+      "Cleaned 7 distinct sources",
+      "Finish - Only profile verification remains",
+      "Verified 1/1 profiles after 1 targeted searches and 0 directory reads",
+      "Evidence score 1.00"
+    ],
+    "extracted_at": "2026-12-20T15:58:13.342123Z"
+  },
+  {
+    "domain": "supabase.com",
+    "company_name": "Supabase",
+    "status": "success",
+    "company_overview": "Supabase is a Postgres development platform. Users can build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings.",
+    "target_audience": "AI builders, Postgres developers, and startups who build production-grade applications with a Postgres database",
+    "industry": "Postgres Development Platform",
+    "products_and_services": [
+      "Authentication",
+      "instant APIs",
+      "Realtime",
+      "Storage",
+      "Postgres database",
+      "Functions",
+      "Vector embeddings"
+    ],
+    "contact_emails": [
+      {
+        "email": "help-events@supabase.com",
+        "category": "help",
+        "source_url": "https://supabase.com/contact-us",
+        "source_type": "official_website",
+        "context": "help-events@supabase.com Events help-events@supabase.com For hackathon or event sponsorship requests. While we can't sponsor every event, we'd love to hear about yours. We'll follow up if it's a good fit."
+      },
+      {
+        "email": "legal@supabase.com",
+        "category": "legal",
+        "source_url": "https://supabase.com/contact-us",
+        "source_type": "official_website",
+        "context": "legal@supabase.com legal@supabase.com Attn: Tracy Lane"
+      },
+      {
+        "email": "privacy@supabase.com",
+        "category": "privacy",
+        "source_url": "https://supabase.com/contact-us",
+        "source_type": "official_website",
+        "context": "privacy@supabase.com Privacy privacy@supabase.com For questions about personal data, data subject rights requests, GDPR/CCPA inquiries, or how Supabase processes personal information."
+      },
+      {
+        "email": "security@supabase.com",
+        "category": "security",
+        "source_url": "https://supabase.com/contact-us",
+        "source_type": "official_website",
+        "context": "security@supabase.com Security security@supabase.com To responsibly disclose potential security vulnerabilities or report suspected security incidents involving Supabase infrastructure or services."
+      },
+      {
+        "email": "abuse@supabase.com",
+        "category": "abuse",
+        "source_url": "https://supabase.com/contact-us",
+        "source_type": "official_website",
+        "context": "abuse@supabase.com Abuse & Acceptable Use abuse@supabase.com To report suspected violations of our Acceptable Use Policy , including spam, phishing, malware, or unlawful activity involving Supabase services."
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Paul Copplestone",
+        "role": "Founder CEO",
+        "linkedin_url": "https://www.linkedin.com/in/paulcopplestone",
+        "linkedin_evidence": {
+          "source_id": "S13",
+          "quote": "Paul Copplestone S20 Founder at Supabase CEO, Supabase. Follow Paul @kiwicopple Follow on X LinkedIn Connect on LinkedIn Alumnus of Y Combinator"
+        },
+        "source_urls": [
+          "https://www.ycombinator.com/companies/supabase",
+          "https://www.ycombinator.com/founders/paul-copplestone"
+        ],
+        "evidence": [
+          {
+            "source_id": "S10",
+            "quote": "Paul Copplestone Founder CEO, Supabase"
+          }
+        ]
+      },
+      {
+        "name": "Ant Wilson",
+        "role": "Founder CTO",
+        "linkedin_url": "https://www.linkedin.com/in/anthony-wilson-46179937",
+        "linkedin_evidence": {
+          "source_id": "S14",
+          "quote": "Ant Wilson S20 Founder at Supabase CTO @ Supabase (YC S20) Follow Ant @antwilson Follow on X LinkedIn Connect on LinkedIn Alumnus of Imperial College London"
+        },
+        "source_urls": [
+          "https://www.ycombinator.com/companies/supabase",
+          "https://www.ycombinator.com/founders/ant-wilson"
+        ],
+        "evidence": [
+          {
+            "source_id": "S10",
+            "quote": "Ant Wilson Founder CTO @ Supabase (YC S20)"
+          }
+        ]
+      }
+    ],
+    "confidence_score": 0.9888,
+    "confidence_label": "HIGH",
+    "confidence_breakdown": {
+      "company_overview": 1.0,
+      "target_audience": 1.0,
+      "contact_information": 1.0,
+      "leadership": 1.0,
+      "source_reliability": 0.925,
+      "reasons": [
+        "Limited coverage, external sources or conflicts"
+      ]
+    },
+    "sources": {
+      "S1": {
+        "url": "https://supabase.com/",
+        "source_type": "official_website",
+        "page_title": "Supabase | The Postgres Development Platform",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S2": {
+        "url": "https://supabase.com/company",
+        "source_type": "official_website",
+        "page_title": "One of the world's fastest-growing open source communities | Supabase",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S3": {
+        "url": "https://supabase.com/contact-us",
+        "source_type": "official_website",
+        "page_title": "Contact Us | Supabase",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S4": {
+        "url": "https://supabase.com/pricing",
+        "source_type": "official_website",
+        "page_title": "Pricing & Fees | Supabase",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S5": {
+        "url": "https://supabase.com/careers",
+        "source_type": "official_website",
+        "page_title": "Careers | Supabase",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S6": {
+        "url": "https://supabase.com/customers/soshi.md",
+        "source_type": "search_result",
+        "page_title": "https://supabase.com/customers/soshi.md",
+        "http_status": null,
+        "search_excerpt": "https://supabase.com/customers/soshi.md Supabase's CLI, branching, local dev support, and type safety made &gt; everything so smooth. &gt; &gt; \\— Michael Long, Co-Founder & CTO, Soshi They also praised the documentation, YouTube tutorials, and early help from the Supabase support team, who advised them on schema design and vault-based credential storage. ## From idea to impact What began as a hackathon project quickly turned into a serious business. [...] &gt; &gt; \\— Elijah Muraoka, Co-Founder & CEO, Soshi ## Why Supabase was the right platform &gt; Supabase didn't just help us move fast. It helped us build with confidence. &gt; &gt; \\— Michael Long, Co-Founder & CTO, Soshi The Soshi team never had to worry about stitching together multiple services or battling vendor lock-in. [...] ## Looking Ahead The next chapter for Soshi is ambitious: - Turning their V1 into a true AI-powered marketing employee - Expanding beyond X to"
+      },
+      "S7": {
+        "url": "https://supabase.com/customers/soshi",
+        "source_type": "search_result",
+        "page_title": "Soshi | Supabase Customer Stories",
+        "http_status": null,
+        "search_excerpt": "Soshi | Supabase Customer Stories # From Hackathon to Funded Startup: How Soshi Built an AI Social Media Manager on Supabase ## Building with Supabase Together, these tools allowed the Soshi team to stay focused on what mattered: building their product and delivering value to users. Supabase gave them the infrastructure, security, and developer ergonomics to move fast—and do it right. > The DX is just excellent. Supabase's CLI, branching, local dev support, and type safety made everything so smooth. > > Michael Long, Co-Founder & CTO, Soshi avatar > > Michael Long, Co-Founder & CTO, Soshi [...] ## From idea to impact > We went from a weekend hackathon project to a funded startup with real users and revenue all during what was supposed to be my last semester in college. > > Elijah Muraoka, Co-Founder & CEO, Soshi avatar > > Elijah Muraoka, Co-Founder & CEO, Soshi ## Why Supabase was the right platform > Supabase d"
+      },
+      "S8": {
+        "url": "https://supabase.com/customers/koodos",
+        "source_type": "search_result",
+        "page_title": "Koodos scales its social discovery app Shelf on Supabase",
+        "http_status": null,
+        "search_excerpt": "Koodos scales its social discovery app Shelf on Supabase # Koodos scales its social discovery app Shelf on Supabase ## Choosing Supabase > Many of the alternatives kind of work, but they don't complete the whole picture. They don't offer object storage hosting. They don't offer user management. So we'd have to think about other solutions to answer those for us. Supabase handles a lot of these core features out of the box. > > Apurva Chitnis, Co-Founder & CTO, Koodos avatar > > Apurva Chitnis, Co-Founder & CTO, Koodos Supabase's combination of observability and hands-on support set it apart from the competition. [...] ## The approach > Apurva Chitnis, Co-Founder & CTO, Koodos - Performance optimization. Working with Supabase's solutions team, the team reduced CPU load from 80 percent to 30 percent through query optimization, better indexing, and partitioning plans for their largest tables. [...] - Rightsizing and cost management. By analyz"
+      },
+      "S9": {
+        "url": "https://www.supabase.com/customers/cofounder",
+        "source_type": "search_result",
+        "page_title": "Cofounder | Supabase Customer Stories",
+        "http_status": null,
+        "search_excerpt": "Cofounder | Supabase Customer Stories # Cofounder builds autonomous companies on Supabase ## AI tools > Imagine on Thursday evening, you have a business idea, and by end of day Friday, you have an actual business set up with everything from infrastructure to sales to marketing. Supabase helps us deliver on this vision for our customers. > > Andrew Pignanelli, CEO, Cofounder avatar > > Andrew Pignanelli, CEO, Cofounder [...] ## Why they chose Supabase Andrew was already a Supabase user before General Intelligence existed. He had taught himself to build applications in the fall of 2024 and reached for Supabase the same way most builders do. > I was learning how to build applications in September of 2024. How do I get a database set up? How do I do auth? Supabase was the pretty much no-brainer answer. > > Andrew Pignanelli, CEO, Cofounder avatar > > Andrew Pignanelli, CEO, Cofounder [...] ## The solution The new Cofounde"
+      },
+      "S10": {
+        "url": "https://www.ycombinator.com/companies/supabase",
+        "source_type": "search_result",
+        "page_title": "Supabase: Build in a weekend. Scale to millions. | Y Combinator",
+        "http_status": null,
+        "search_excerpt": "Supabase: Build in a weekend. Scale to millions. | Y Combinator Each project within Supabase is an isolated Postgres cluster, allowing customers to scale independently, while still providing the features that you need to build: instant database setup, auth, row level security, realtime data streams, auto-generating APIs, and a simple to use web interface. We are 100% remote. Active Founders Paul Copplestone Founder CEO, Supabase. Paul Copplestone Founder CEO, Supabase. Ant Wilson Founder CTO @ Supabase (YC S20) Ant Wilson Founder CTO @ Supabase (YC S20)"
+      },
+      "S11": {
+        "url": "https://techcrunch.com/2025/10/03/supabase-nabs-5b-valuation-four-months-after-hitting-2b",
+        "source_type": "search_result",
+        "page_title": "Supabase nabs $5B valuation, four months after hitting $2B | TechCrunch",
+        "http_status": null,
+        "search_excerpt": "Supabase nabs $5B valuation, four months after hitting $2B | TechCrunch Open source database service Supabase was founded in 2020 by CEO Paul Copplestone and CTO Ant Wilson (pictured above), a few years before the LLM-powered vibe-coding craze spawned. It was originally a Y Combinator startup that offered developers a Postgres-based open source alternative to Google’s Firebase. Firebase is a database that was also designed to power AI apps."
+      },
+      "S12": {
+        "url": "https://www.prnewswire.com/news-releases/supabase-raises-100m-at-5b-valuation-co-led-by-accel-and-peak-xv-302573153.html",
+        "source_type": "search_result",
+        "page_title": "Supabase Raises $100M at $5B Valuation, Co-Led by Accel and Peak XV",
+        "http_status": null,
+        "search_excerpt": "Supabase Raises $100M at $5B Valuation, Co-Led by Accel and Peak XV # Supabase Raises $100M at $5B Valuation, Co-Led by Accel and Peak XV \"Our community is what makes Supabase special, and it's a priority to give them the opportunity to co-invest in what we're building,\" said Paul Copplestone, co-founder and CEO of Supabase. \"With the new capital we'll continue serving our community of over 4 million developers while building open source tools to scale Postgres.\" [...] The new capital will accelerate Supabase's work on \"Multigres\", an enterprise-scale version of its platform designed for large, data-intensive applications. To lead the effort, Supabase has hired Sugu Sougoumarane, the co-creator of Vitess. Sougoumarane is among a growing list of industry-leading database and open source founders working at Supabase; including Postgres core contributors, the NGINX co-founder, and the founders of various Y Combinator companies."
+      },
+      "S13": {
+        "url": "https://www.ycombinator.com/founders/paul-copplestone",
+        "source_type": "public_directory",
+        "page_title": "Y Combinator",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S14": {
+        "url": "https://www.ycombinator.com/founders/ant-wilson",
+        "source_type": "public_directory",
+        "page_title": "Y Combinator",
+        "http_status": 200,
+        "search_excerpt": null
+      }
+    },
+    "evidence": {
+      "company_name": [
+        {
+          "source_id": "S1",
+          "quote": "Supabase"
+        }
+      ],
+      "industry": [
+        {
+          "source_id": "S1",
+          "quote": "Postgres Development Platform"
+        }
+      ],
+      "product/Authentication": [
+        {
+          "source_id": "S1",
+          "quote": "Authentication"
+        }
+      ],
+      "product/instant APIs": [
+        {
+          "source_id": "S1",
+          "quote": "instant APIs"
+        }
+      ],
+      "product/Realtime": [
+        {
+          "source_id": "S1",
+          "quote": "Realtime"
+        }
+      ],
+      "product/Storage": [
+        {
+          "source_id": "S1",
+          "quote": "Storage"
+        }
+      ],
+      "company_overview": [
+        {
+          "source_id": "S1",
+          "quote": "Supabase | The Postgres Development Platform"
+        },
+        {
+          "source_id": "S1",
+          "quote": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings."
+        }
+      ],
+      "product/Postgres database": [
+        {
+          "source_id": "S1",
+          "quote": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings."
+        }
+      ],
+      "product/Functions": [
+        {
+          "source_id": "S1",
+          "quote": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings."
+        }
+      ],
+      "product/Vector embeddings": [
+        {
+          "source_id": "S1",
+          "quote": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings."
+        }
+      ],
+      "target_audience": [
+        {
+          "source_id": "S1",
+          "quote": "AI Builders"
+        },
+        {
+          "source_id": "S1",
+          "quote": "Postgres Devs"
+        },
+        {
+          "source_id": "S1",
+          "quote": "Startups"
+        },
+        {
+          "source_id": "S1",
+          "quote": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free."
+        }
+      ]
+    },
+    "company_linkedin_urls": [],
+    "company_linkedin_sources": {},
+    "execution_metrics": {
+      "pages_discovered": 562,
+      "pages_attempted": 5,
+      "pages_scraped": 5,
+      "pages_failed": 0,
+      "pages_duplicate": 0,
+      "directory_requests": 3,
+      "raw_html_bytes": 2622752,
+      "cleaned_text_bytes": 53194,
+      "estimated_tokens_before": 15584,
+      "estimated_tokens_after": 5351,
+      "content_reduction_percentage": 65.66,
+      "input_tokens": 5278,
+      "output_tokens": 713,
+      "total_tokens": 5991,
+      "estimated_llm_cost_usd": 0.00115394,
+      "estimated_search_cost_usd": 0.008,
+      "estimated_total_cost_usd": 0.00915394,
+      "search_requests": 1,
+      "execution_time_seconds": 72.511,
+      "requests": [
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 3.575,
+          "status": "ok",
+          "input_tokens": 3260,
+          "output_tokens": 522,
+          "total_tokens": 3782,
+          "estimated_cost_usd": 0.00074212
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 0.882,
+          "status": "ok",
+          "input_tokens": 421,
+          "output_tokens": 48,
+          "total_tokens": 469,
+          "estimated_cost_usd": 8.885e-05
+        },
+        {
+          "provider": "tavily",
+          "model": null,
+          "retry_count": 0,
+          "duration_seconds": 0.574,
+          "status": "ok",
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_cost_usd": 0.008
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 0.715,
+          "status": "ok",
+          "input_tokens": 1597,
+          "output_tokens": 143,
+          "total_tokens": 1740,
+          "estimated_cost_usd": 0.00032297
+        }
+      ]
+    },
+    "errors": [],
+    "warnings": [
+      "Discarded unsupported company_overview",
+      "Discarded unsupported target_audience"
+    ],
+    "decisions": [
+      "Loading homepage",
+      "Discovered 561 relevant URLs including homepage",
+      "Fetching 3 ranked pages",
+      "Cleaned 4 distinct sources",
+      "Requesting structured extraction from 4 sources",
+      "Checked model claims against submitted evidence",
+      "Crawl - More website evidence needed - leadership",
+      "Fetching 1 ranked pages",
+      "Cleaned 5 distinct sources",
+      "Requesting leadership only from 1 sources",
+      "Checked model claims against submitted evidence",
+      "Search - Website evidence insufficient - leadership",
+      "Reviewed 8 public snippets from 1 queries",
+      "Requesting leadership only from 7 sources",
+      "Checked model claims against submitted evidence",
+      "Finish - Only profile verification remains",
+      "Verified 2/2 profiles after 0 targeted searches and 3 directory reads",
+      "Evidence score 0.99"
+    ],
+    "extracted_at": "2026-12-20T15:59:25.866358Z"
+  },
+  {
+    "domain": "vapi.ai",
+    "company_name": "Vapi",
+    "status": "success",
+    "company_overview": "Vapi offers voice AI agents for developers. Users can build, test, and deploy advanced voice AI agents in minutes with Vapi.",
+    "target_audience": "Developers, builders, early teams, and teams scaling in production who build, test, and deploy advanced voice AI agents",
+    "industry": "Voice AI",
+    "products_and_services": [
+      "Voice AI agents",
+      "Vapi phone number",
+      "Vapi Scale",
+      "Agent Loop"
+    ],
+    "contact_emails": [
+      {
+        "email": "support@vapi.ai",
+        "category": "support",
+        "source_url": "https://docs.vapi.ai/support",
+        "source_type": "official_website",
+        "context": "support@vapi.ai Discord community Peer-to-peer help from other Vapi developers, open to everyone. Email Contact support at support@vapi.ai . Core and higher include a response service-level agreement. Dedicated Slack Pro and Premier include a dedicated Slack channel for direct access to the Vapi team. Premier support Premier adds a named support team."
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Jordan Dearsley",
+        "role": "Founder & CEO",
+        "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+        "linkedin_evidence": {
+          "source_id": "S12",
+          "quote": "Jordan Dearsley W21 Founder at Vapi Founder, CEO @ Vapi Follow Jordan LinkedIn Connect on LinkedIn"
+        },
+        "source_urls": [
+          "https://vapi.ai/vapicon-2026",
+          "https://www.ycombinator.com/founders/jordan-dearsley"
+        ],
+        "evidence": [
+          {
+            "source_id": "S6",
+            "quote": "Jordan Dearsley Founder & CEO @ Vapi"
+          }
+        ]
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Founder & CTO",
+        "linkedin_url": "https://www.linkedin.com/in/nikhilro",
+        "linkedin_evidence": {
+          "source_id": "S13",
+          "quote": "Nikhil Gupta W21 Founder at Vapi Founder, CTO @ Vapi Follow Nikhil @1729_gupta Follow on X LinkedIn Connect on LinkedIn"
+        },
+        "source_urls": [
+          "https://vapi.ai/vapicon-2026",
+          "https://www.ycombinator.com/founders/nikhil-gupta"
+        ],
+        "evidence": [
+          {
+            "source_id": "S6",
+            "quote": "Nikhil Gupta Founder & CTO @ Vapi"
+          }
+        ]
+      }
+    ],
+    "confidence_score": 0.9812,
+    "confidence_label": "HIGH",
+    "confidence_breakdown": {
+      "company_overview": 1.0,
+      "target_audience": 1.0,
+      "contact_information": 1.0,
+      "leadership": 1.0,
+      "source_reliability": 0.875,
+      "reasons": [
+        "Limited coverage, external sources or conflicts"
+      ]
+    },
+    "sources": {
+      "S1": {
+        "url": "https://vapi.ai/",
+        "source_type": "official_website",
+        "page_title": "Vapi - Build Advanced Voice AI Agents",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S2": {
+        "url": "https://docs.vapi.ai/support",
+        "source_type": "official_website",
+        "page_title": "Support | Vapi",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S3": {
+        "url": "https://vapi.ai/pricing",
+        "source_type": "official_website",
+        "page_title": "Vapi - Build Advanced Voice AI Agents",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S4": {
+        "url": "https://vapi.ai/sales",
+        "source_type": "official_website",
+        "page_title": "Contact Sales - VAPI",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S5": {
+        "url": "https://vapi.ai/careers",
+        "source_type": "official_website",
+        "page_title": "VAPI - Careers",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S6": {
+        "url": "https://vapi.ai/vapicon-2026",
+        "source_type": "search_result",
+        "page_title": "VapiCon 2026",
+        "http_status": null,
+        "search_excerpt": "VapiCon 2026 - Jordan Dearsley, Founder & CEO @ Vapi [...] ## Jordan Dearsley Founder & CEO @ Vapi - Nikhil Gupta, Founder & CTO @ Vapi ## Nikhil Gupta Founder & CTO @ Vapi - Harrison Chase, Co-Founder & CEO @ Langchain ## Harrison Chase Co-Founder & CEO @ Langchain - Guillermo Rauch, CEO @Vercel ## Guillermo Rauch CEO @Vercel - Scott Stephenson, Co-Founder & CEO @ Deepgram ## Scott Stephenson Co-Founder & CEO @ Deepgram - Tanay Kothari, Founder & CEO @ Wispr Flow ## Tanay Kothari Founder & CEO @ Wispr Flow [...] ## Brooke Hopkins Founder & CEO @ Coval - Davit Baghdasaryan, Co-Founder & CEO @ Krisp ## Davit Baghdasaryan Co-Founder & CEO @ Krisp - Michael Grinich, Founder & CEO @ WorkOS ## Michael Grinich Founder & CEO @ WorkOS - ![Laurie Voss, Head of Developer Relation"
+      },
+      "S7": {
+        "url": "https://vapi.ai/blog/the-frontier-voice-ai-summit-is-back-heres-whos-coming",
+        "source_type": "search_result",
+        "page_title": "The Frontier Voice AI summit is back. Here's who's coming. - Vapi AI Blog",
+        "http_status": null,
+        "search_excerpt": "The Frontier Voice AI summit is back. Here's who's coming. - Vapi AI Blog # The Frontier Voice AI summit is back. Here's who's coming. ## The lineup so far That starts with the people building the models and infrastructure: the teams behind how voice agents hear, speak, and connect, from speech recognition and voice synthesis to the real-time audio and telephony layers underneath. - Scott Stephenson, Co-Founder & CEO, Deepgram - Klemen Simonic, CEO, Soniox - Neil Zeghidour, CEO, Gradium - Brandon Yang, Co-Founder, Cartesia - Kwindla Hultman Kramer, Co-Founder & CEO, Daily - Andy O'Dower, VP, Field CTO, Twilio [...] - Alejandro Maza, Chief Product and AI Officer, Kavak - Alberto Lopez Toledo, CTO and Co-Founder, Cityblock Health - Homer Kay, SVP Data Science & AI, Spring Venture Group - Chris Manko, CTO, Smart General Practice, NHS - Vijeth Vijaykumar Descartes, Gen AI Solutions Lead, Descartes Systems Group - Shoham Shitrit, Applied AI Engineer, Percepta [..."
+      },
+      "S8": {
+        "url": "https://vapi.ai/blog/vapicon-2026-round-up-recordings",
+        "source_type": "search_result",
+        "page_title": "VapiCon 2026: Agent Loop, voice agents in production, and what’s on the Frontier - Vapi AI Blog",
+        "http_status": null,
+        "search_excerpt": "VapiCon 2026: Agent Loop, voice agents in production, and what’s on the Frontier - Vapi AI Blog # VapiCon 2026: Agent Loop, voice agents in production, and what’s on the Frontier Our CEO, Jordan Dearsley, announced new products on stage, including Agent Loop, a new harness built on Vapi that builds your voice agent, scores every call against your business goal, and keeps improving it on its own. Additionally, customers shared lessons from the voice deployments they run in production, and the people building the models underneath talked about where voice is headed. Here’s what happened during two action-packed days at VapiCon. [...] ## Vapi users deploying voice AI at Scale Cityblock Health. Alberto Lopez Toledo, CTO, Joshua Ruminski, SVP of Member Engagement & Experience, and Sam Loewner, VP of Member Experience, joined Shoham Shitrit, tech lead at Percepta, and Vapi’s Lisa Gohil for a panel on patient experience. Cityblock serves Medicare and Medicaid members, and an AI agent now"
+      },
+      "S9": {
+        "url": "https://vapi.ai/vapicon-2026/agenda",
+        "source_type": "search_result",
+        "page_title": "Agenda — VapiCon 2026",
+        "http_status": null,
+        "search_excerpt": "Agenda — VapiCon 2026 VapiCon 2026 Scroll November 11–12 · San Francisco # AGENDA. 2 Days 1,200+ Attendees 50+ Speakers 20+ Sponsors Builder Track Operator Track 8:30 AM Light Breakfast Doors open 9:30 AM Opening Keynote Opening Keynote + Vapi Product & Company Update Jordan Dearsley Founder & CEO · Vapi VapiVapi Vapi 10:15 AM Morning Keynote How the Next Voice Agents Will Be Built Scott Stephenson CEO · Deepgram DeepgramDeepgram Deepgram 11:00 AM · Breakout 1 Builder Track Stage 1 [...] Rest Joshua March Co-Founder & CEO · Veritus VeritusVeritus Veritus Charles Hua Head of Product & Engineering · Pinnacle PinnaclePinnacle Pinnacle Ryan Ratner Sr. Product Marketing Manager · Vapi VapiVapi Vapi 11:30 AM Lunch Break 11:30 AM to 1:00 PM 1:00 PM · Breakout 2 Builder Track Stage 2 FDE Demo: Emotional Sentiment with High Speed Classifier Models Noah Raynor Forward D"
+      },
+      "S10": {
+        "url": "https://email.vapi.ai/",
+        "source_type": "search_result",
+        "page_title": "Vapi",
+        "http_status": null,
+        "search_excerpt": "Vapi # What people are saying about us @RelevanceAI_ What did we demo? A real-time, natural voice AI, powered by the Groq LPU Inference Engine over 12,000km and 12 timezones away. You know you've set new expectations when most of the audience takes out their cellphones and begin recording your demo. The future of AI is here in 2024, thanks to #GroqSpeed 😀 Also thank you to those who created the software and AI that made it possible: Vapi, Mistral AI, Deepgram, PlayHT, and AI at Meta. Image 24 Jonathan Ross CEO & Founder, Groq [...] You can get started quickly, but their APIs also give you a lot of flexibility. And they've solved a bunch of the hard, low-level stuff so you don't have to worry about things like echo cancellation, picking the fastest endpoints if you're using Azure, web socket reconnection logic across different platforms, supporting WebRTC (apps, web pages) and PSTN (tele"
+      },
+      "S11": {
+        "url": "https://www.ycombinator.com/companies/vapi/jobs/BnVHTaQ-founding-infrastructure-software-engineer",
+        "source_type": "search_result",
+        "page_title": "https://www.ycombinator.com/companies/vapi/jobs/BnVHTaQ-founding-infrastructure-software-engineer",
+        "http_status": null,
+        "search_excerpt": "https://www.ycombinator.com/companies/vapi/jobs/BnVHTaQ-founding-infrastructure-software-engineer Image 2 Vapi Voice AI for developers. Founding Infrastructure Software Engineer $150K - $300K / 0.10% - 0.40% Location San Francisco, CA, US Job Type Full-time Experience 6+ years Connect directly with founders of the best YC-funded startups. Apply to role › Image 3: Jordan Dearsley Jordan Dearsley Founder About the role [...] # Company Overview We launched in March, scaled revenue, and raised this past week. We’re a small team of 6 and growing. We're building out the founding team in-person in SF to scale what’s working. ### Mission The Founding Senior Engineer (Infra) will be responsible for scaling Vapi’s real-time conversational infrastructure to millions of concurrent calls, while ensuring every call gets picked up within 1s with 99.9% reliability. You’ll also be a foundational part of how we build the culture at Vapi. [...] # Qualifications * Previous Founding"
+      },
+      "S12": {
+        "url": "https://www.ycombinator.com/founders/jordan-dearsley",
+        "source_type": "public_directory",
+        "page_title": "Y Combinator",
+        "http_status": 200,
+        "search_excerpt": null
+      },
+      "S13": {
+        "url": "https://www.ycombinator.com/founders/nikhil-gupta",
+        "source_type": "public_directory",
+        "page_title": "Y Combinator",
+        "http_status": 200,
+        "search_excerpt": null
+      }
+    },
+    "evidence": {
+      "company_name": [
+        {
+          "source_id": "S1",
+          "quote": "name Vapi"
+        }
+      ],
+      "company_overview": [
+        {
+          "source_id": "S1",
+          "quote": "description Voice AI agents for developers"
+        },
+        {
+          "source_id": "S4",
+          "quote": "Build, test, and deploy advanced voice AI agents in minutes with Vapi"
+        }
+      ],
+      "industry": [
+        {
+          "source_id": "S1",
+          "quote": "Voice AI agents for developers"
+        }
+      ],
+      "target_audience": [
+        {
+          "source_id": "S1",
+          "quote": "description Voice AI agents for developers"
+        },
+        {
+          "source_id": "S3",
+          "quote": "For builders & early teams"
+        },
+        {
+          "source_id": "S3",
+          "quote": "For scaling teams in production"
+        },
+        {
+          "source_id": "S1",
+          "quote": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI."
+        }
+      ],
+      "product/Voice AI agents": [
+        {
+          "source_id": "S1",
+          "quote": "description Voice AI agents for developers"
+        }
+      ],
+      "product/Vapi phone number": [
+        {
+          "source_id": "S3",
+          "quote": "- 1 included Vapi phone number"
+        },
+        {
+          "source_id": "S3",
+          "quote": "- 5 included Vapi phone numbers"
+        }
+      ],
+      "product/Vapi Scale": [
+        {
+          "source_id": "S4",
+          "quote": "Vapi Scale is built for teams that need reliability, scale, and support."
+        }
+      ],
+      "product/Agent Loop": [
+        {
+          "source_id": "S8",
+          "quote": "announced new products on stage, including Agent Loop, a new harness built on Vapi"
+        }
+      ]
+    },
+    "company_linkedin_urls": [
+      "https://www.linkedin.com/company/vapi-ai"
+    ],
+    "company_linkedin_sources": {
+      "https://www.linkedin.com/company/vapi-ai": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "execution_metrics": {
+      "pages_discovered": 644,
+      "pages_attempted": 5,
+      "pages_scraped": 5,
+      "pages_failed": 0,
+      "pages_duplicate": 0,
+      "directory_requests": 3,
+      "raw_html_bytes": 1193734,
+      "cleaned_text_bytes": 19406,
+      "estimated_tokens_before": 5325,
+      "estimated_tokens_after": 5123,
+      "content_reduction_percentage": 3.79,
+      "input_tokens": 5206,
+      "output_tokens": 691,
+      "total_tokens": 5897,
+      "estimated_llm_cost_usd": 0.00113378,
+      "estimated_search_cost_usd": 0.008,
+      "estimated_total_cost_usd": 0.00913378,
+      "search_requests": 1,
+      "execution_time_seconds": 50.809,
+      "requests": [
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 1.453,
+          "status": "ok",
+          "input_tokens": 3247,
+          "output_tokens": 437,
+          "total_tokens": 3684,
+          "estimated_cost_usd": 0.00070931
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 0.733,
+          "status": "ok",
+          "input_tokens": 436,
+          "output_tokens": 49,
+          "total_tokens": 485,
+          "estimated_cost_usd": 9.176e-05
+        },
+        {
+          "provider": "tavily",
+          "model": null,
+          "retry_count": 0,
+          "duration_seconds": 0.818,
+          "status": "ok",
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "estimated_cost_usd": 0.008
+        },
+        {
+          "provider": "groq",
+          "model": "openai/gpt-oss-20b",
+          "retry_count": 0,
+          "duration_seconds": 0.84,
+          "status": "ok",
+          "input_tokens": 1523,
+          "output_tokens": 205,
+          "total_tokens": 1728,
+          "estimated_cost_usd": 0.00033271000000000006
+        }
+      ]
+    },
+    "errors": [],
+    "warnings": [
+      "Discarded unsupported target_audience",
+      "Discarded unsupported product",
+      "Discarded unsupported leadership claim"
+    ],
+    "decisions": [
+      "Loading homepage",
+      "Discovered 287 relevant URLs including homepage",
+      "Fetching 3 ranked pages",
+      "Cleaned 4 distinct sources",
+      "Requesting structured extraction from 4 sources",
+      "Checked model claims against submitted evidence",
+      "Crawl - More website evidence needed - leadership",
+      "Fetching 1 ranked pages",
+      "Cleaned 5 distinct sources",
+      "Requesting leadership only from 1 sources",
+      "Checked model claims against submitted evidence",
+      "Search - Website evidence insufficient - leadership",
+      "Reviewed 8 public snippets from 1 queries",
+      "Requesting leadership only from 6 sources",
+      "Checked model claims against submitted evidence",
+      "Finish - Only profile verification remains",
+      "Verified 2/2 profiles after 0 targeted searches and 3 directory reads",
+      "Evidence score 0.98"
+    ],
+    "extracted_at": "2026-12-20T16:00:16.684165Z"
+  }
+]
